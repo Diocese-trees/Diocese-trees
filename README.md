@@ -122,6 +122,15 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 ## <img src="https://api.iconify.design/lucide/globe.svg?color=%2343225E" width="20" align="absmiddle" alt="" /> Website: Advegen
 
+<p align="left">
+  <a href="https://advegen.github.io/advegen-main/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg">
+      <img src="assets/advegen-mark-light.jpg" alt="Advegen" height="72">
+    </picture>
+  </a>
+</p>
+
 ### **Advegen**
 > *Strategy-led branding, built as a deliberately small static site.*
 
@@ -155,13 +164,13 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 </table>
 
 ### Community, Ecosystem & Past Projects
-| Project | Role & Summary | Links |
-| :--- | :--- | :--- |
-| **Advegen** | **Website.** One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
-| **The Creative Nexus (TCN)** | **Website.** Community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| **Brandvegen** | **Project.** Cohort for branding (plus the personal branding & outreach skill). | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
-| **ELITE** | **Project.** Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
+| Mark | Project / Website | Role & Summary | Links |
+| :---: | :--- | :--- | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** Community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| <img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="28" alt="Brandvegen"> | **Brandvegen** | **Project.** Cohort for branding (plus the personal branding & outreach skill). | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
+| <img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="28" alt="Alfaaz"> | **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
 
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
 
