@@ -119,7 +119,7 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 ---
 
-## 🆕 New Project (One of My Main Websites)
+## 🌐 Website: Advegen
 
 ### **Advegen**
 > *Strategy-led branding, built as a deliberately small static site.*
@@ -156,10 +156,11 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 ### Community, Ecosystem & Past Projects
 | Project | Role & Summary | Links |
 | :--- | :--- | :--- |
-| **Advegen** | One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
-| **The Creative Nexus (TCN)** | Community builder with a community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| **ELITE** | Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| **Alfaaz** | Helping Alfaaz being built alongside the core initiatives. | Active build |
+| **Advegen** | **Website.** One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
+| **The Creative Nexus (TCN)** | **Website.** Community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| **Brandvegen** | **Project.** Cohort for branding (plus the personal branding & outreach skill). | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
+| **ELITE** | **Project.** Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
 
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
 
