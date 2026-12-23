@@ -86,31 +86,32 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <a href="https://emplowise.vercel.app/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-dark.png">
-          <img src="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-light.png" alt="Emplowise" width="220">
+          <img src="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-light.png" alt="Emplowise" height="60">
         </picture>
       </a>
       <br /><br />
       <strong>Emplowise</strong><br />
-      Helping SMEs &amp; startups manage talent, resources, and prospects strategically.<br /><br />
+      <em>"Manage talent, resources &amp; prospects."</em><br />
+      Helping SMEs &amp; startups manage human capital strategically with expert advice.<br /><br />
       <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Live-emplowise.vercel.app-065f46?style=flat-square" alt="Emplowise Live" /></a>
       <a href="https://github.com/Diocese-trees/Emplowise-Website-Phase-I"><img src="https://img.shields.io/badge/Site-Repo-1f2937?style=flat-square&logo=github" alt="Site Repo" /></a>
       <a href="https://github.com/Diocese-trees/Emplowise-Docs"><img src="https://img.shields.io/badge/Brand%20Kit-Docs-1f2937?style=flat-square&logo=github" alt="Docs Repo" /></a>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <a href="https://emplostart.vercel.app/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-reverse-1200.png">
-          <img src="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-primary-1200.png" alt="EmploStart" width="220">
+          <img src="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-primary-1200.png" alt="EmploStart" height="60">
         </picture>
       </a>
       <br /><br />
       <strong>EmploStart (Biggest Project)</strong><br />
       <em>"The job market is the problem, you are not."</em><br />
-      A cross-device platform designed to help you career pivot, plan, and prepare with a system that works, no guesses.<br /><br />
+      A cross-device platform to career pivot, plan, and prepare with a system that works.<br /><br />
       <a href="https://emplostart.vercel.app/"><img src="https://img.shields.io/badge/Live-emplostart.vercel.app-065f46?style=flat-square" alt="EmploStart Live" /></a>
       <a href="https://github.com/Diocese-trees/EmploStart"><img src="https://img.shields.io/badge/App-Repo-1f2937?style=flat-square&logo=github" alt="EmploStart Repo" /></a>
     </td>
