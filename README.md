@@ -3,10 +3,13 @@
   <img src="assets/banner.png" width="100%" alt="Abdul Hadi: who do you look for! but the man in the mirror is staring at you" />
 </p>
 
-<!-- Animated Typing Tagline (Bebas Neue + Brand Teal) -->
+<!-- Animated Typing Tagline (Dark: Teal | Light: Red | Italic Serif) -->
 <p align="center">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=400&size=28&duration=3200&pause=1000&color=0F766E&center=true&vCenter=true&width=760&lines=I'm+a+marketer+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+master+of+none;that+can+outperform+a+master+of+one.;Building+Emplowise%2C+Advegen+%26+D+I+S+C+R+E+E+T." alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3600&pause=2200&color=0F766E&center=true&vCenter=true&width=780&lines=I'm+a+MARKETER+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none;that+can+OUTPERFORM+a+master+of+one.;Building+EMPLOWISE%2C+Advegen+%26+D+I+S+C+R+E+E+T." />
+      <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3600&pause=2200&color=DC2626&center=true&vCenter=true&width=780&lines=I'm+a+MARKETER+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none;that+can+OUTPERFORM+a+master+of+one.;Building+EMPLOWISE%2C+Advegen+%26+D+I+S+C+R+E+E+T." alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 
