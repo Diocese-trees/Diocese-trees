@@ -3,12 +3,12 @@
   <img src="assets/banner.png" width="100%" alt="Abdul Hadi: who do you look for! but the man in the mirror is staring at you" />
 </p>
 
-<!-- Animated Typing Tagline (Dark: Teal | Light: Red | Italic Serif) -->
+<!-- Animated Typing Tagline (Dark: Teal | Light: Red) -->
 <p align="center">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3600&pause=2200&color=0F766E&center=true&vCenter=true&width=780&lines=I'm+a+MARKETER+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none;that+can+OUTPERFORM+a+master+of+one.;Building+EMPLOWISE%2C+Advegen+%26+D+I+S+C+R+E+E+T." />
-      <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3600&pause=2200&color=DC2626&center=true&vCenter=true&width=780&lines=I'm+a+MARKETER+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none;that+can+OUTPERFORM+a+master+of+one.;Building+EMPLOWISE%2C+Advegen+%26+D+I+S+C+R+E+E+T." alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=3600&pause=2400&color=0F766E&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" />
+      <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=3600&pause=2400&color=DC2626&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" alt="Typing SVG" />
     </picture>
   </a>
 </p>
@@ -28,6 +28,10 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 **Direction:** Future AI-Assisted, then Technical Product Designer.
 
 **Future Core Focus:** Marketing · People Management · Corporate Leadership · Event Marketing
+
+**Mission:** To be a market leader in any market I operate in for service, quality & speed.
+
+**Vision:** To support anyone with an idea without thinking or making them realize there's a cheerleader.
 
 ---
 
