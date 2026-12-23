@@ -34,10 +34,10 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 | Focus Area | Track |
 | :--- | :--- |
-| **Marketing** | Strategy, positioning, storytelling, and demand |
-| **People Management** | Building, aligning, and supporting small teams |
-| **Corporate Leadership** | Decision-making, operations, and ownership |
-| **Event Marketing** | End-to-end promotion, rooms, and community signups |
+| **Marketing** | Strategy, Copywriting, storytelling, Content Creation and Growth |
+| **People Management** | Building, aligning, leading and training teams |
+| **Corporate Leadership** | Decision-making, operations, ownership, alliances, meetings & planning |
+| **Event Marketing** | End-to-end curation, event planning, event management, outreach, vendors |
 
 ---
 
