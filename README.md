@@ -55,7 +55,7 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 ### **DECIPHER: Interactive Portfolio (Work in Progress)**
 My personal portfolio is a stark difference from my actual CV, and it clearly needs support and active feedback. My ambition is to mimic the old DVD visuals of *The Matrix* franchise alongside my uncooked idea of **Decipher**, the answer to my problem statement **D I S C R E E T**.
 
-It is bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light, Dark, and True AMOLED themes. The engine is live, while campaign photos, reel thumbnails, achievement badges, and full case-study writeups are still being worked through.
+It is just a portfolio to be updated as my skills increase. Right now it is a mess, and campaign photos, reel thumbnails, achievement badges, and full case-study writeups are still being worked through.
 
 <p align="left">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Live%20Build-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Portfolio" /></a>
@@ -113,7 +113,8 @@ It is bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light,
 | **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
 
 ### Community, Past Projects & Artist Note
-- **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)**: Hand-written 11-page static website for a Karachi creative & networking ecosystem (no build step, light/dark themes) · [Live Site](https://diocese-trees.github.io/the-creative-nexus/)
+- **Community Builder:** **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)** · [Live Site](https://diocese-trees.github.io/the-creative-nexus/) (a community site currently looking for care; hand-written 11-page static site, no build step, light/dark themes)
+- **Elite:** Mentioned from my GitHub work and ongoing experiments
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
 
 > *Side note: I'm an artist through and through, working across visual arts (graphic design in Canva and design language), acting, writing, and poetry, including some voice artist work done without any use of AI.*
