@@ -132,9 +132,9 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 </p>
 
 ### **Advegen**
-> *Strategy-led branding, built as a deliberately small static site.*
+> *Branding built on strategy. We do what we say.*
 
-Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/dark themes. Advegen is one of my main websites and the studio behind **Brandvegen**.
+I built the base for our team to create our website as a selling point and proof of work. One of my main websites, and the studio behind **Brandvegen**.
 
 <p align="left">
   <a href="https://advegen.github.io/advegen-main/"><img src="https://img.shields.io/badge/Advegen-Live%20Site-43225E?style=flat-square&logo=githubpages&logoColor=white" alt="Advegen Live" /></a>
@@ -166,9 +166,9 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 ### Community, Ecosystem & Past Projects
 | Mark | Project / Website | Role & Summary | Links |
 | :---: | :--- | :--- | :--- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** Community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** Branding built on strategy. Built the base for our team to create our website as a selling point and proof of work. We do what we say. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** A support system that redefines community by tying industry gaps, supporting in multiple ways, and being there for you when others are "fake busy." | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Lead with an example and become the change you want to reform in your surroundings. A well-structured cohort to build a career in social entrepreneurship and advocate for causes larger than your life. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="28" alt="Brandvegen"> | **Brandvegen** | **Project.** Cohort for branding (plus the personal branding & outreach skill). | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="28" alt="Alfaaz"> | **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
 
