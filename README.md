@@ -1,6 +1,6 @@
 <!-- Custom Header Banner -->
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Abdul Hadi — who do you look for! but the man in the mirror is staring at you" />
+  <img src="assets/banner.png" width="100%" alt="Abdul Hadi: who do you look for! but the man in the mirror is staring at you" />
 </p>
 
 <!-- Animated Typing Tagline -->
@@ -20,16 +20,26 @@
 
 <br />
 
-I'm **Abdul Hadi** — a Karachi-based marketer (3+ years, 31k+ organic views, 700+ event signups) who writes honest copy and tells stories through small, live experiments. Right now I'm **vibe coding** real web tools and AI skills with **Antigravity, Qoder, Freebuff, and Gemini** while steadily learning **SEO and web development** from the ground up.
+I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+ event signups) who writes honest copy and tells stories through small, live experiments. Right now I'm **vibe coding** real web tools and AI skills with **Antigravity, Qoder, Freebuff, and Gemini** while steadily learning **SEO and web development** from the ground up.
 
 ---
 
 ## 🧭 Passion Problem Statement *(Not a Project)*
 
 ### **D I S C R E E T**
+
+<p align="left">
+  <a href="https://diocese-trees.github.io/discreet/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/discreet-logo-dark.jpg">
+      <img src="assets/discreet-logo-light.jpg" alt="D I S C R E E T" width="140">
+    </picture>
+  </a>
+</p>
+
 > *Career advice is not the problem. Direction is.*
 
-**D I S C R E E T** is a career-building initiative — *from learner, by learners* — operating across schools, colleges, online spaces, and ongoing projects. Built as a 12-page interactive dossier, a 28-member collective, and a live roadmap engine.
+**D I S C R E E T** is a career-building initiative (*from learner, by learners*) operating across schools, colleges, online spaces, and ongoing projects. Built as a 12-page interactive dossier, a 28-member collective, and a live roadmap engine.
 
 <p align="left">
   <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Live%20Site-D%20I%20S%20C%20R%20E%20E%20T-111827?style=flat-square&logo=githubpages&logoColor=white" alt="D I S C R E E T Live" /></a>
@@ -42,8 +52,8 @@ I'm **Abdul Hadi** — a Karachi-based marketer (3+ years, 31k+ organic views, 7
 
 ## 🛠️ Portfolio That Needs Fixing
 
-### **DECIPHER — Interactive Portfolio (Work in Progress)**
-My personal portfolio — bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light, Dark, and True AMOLED themes. The engine is live, **but it still needs fixing**: campaign photos, reel thumbnails, achievement badges, and full case-study writeups are actively being filled in.
+### **DECIPHER: Interactive Portfolio (Work in Progress)**
+My personal portfolio is bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light, Dark, and True AMOLED themes. The engine is live, **but it still needs fixing**: campaign photos, reel thumbnails, achievement badges, and full case-study writeups are actively being filled in.
 
 <p align="left">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Live%20Build-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Portfolio" /></a>
@@ -100,8 +110,8 @@ My personal portfolio — bilingual (**English + Urdu RTL**), keyboard-first (`C
 | **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
 
 ### Community & Web Experiments
-- **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)** — Hand-written 11-page static website for a Karachi creative & networking ecosystem (no build step, light/dark themes) · [Live Site](https://diocese-trees.github.io/the-creative-nexus/)
-- **Earlier Python Experiments** — [Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI (MinMax)](https://github.com/Diocese-trees/red-blue_nimgame)
+- **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)**: Hand-written 11-page static website for a Karachi creative & networking ecosystem (no build step, light/dark themes) · [Live Site](https://diocese-trees.github.io/the-creative-nexus/)
+- **Earlier Python Experiments**: [Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI (MinMax)](https://github.com/Diocese-trees/red-blue_nimgame)
 
 ---
 
