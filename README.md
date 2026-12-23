@@ -1,6 +1,6 @@
-<!-- Animated Header Banner -->
+<!-- Custom Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:059669&height=210&section=header&text=Abdul%20Hadi&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Marketer%20%E2%80%A2%20Storyteller%20%E2%80%A2%20Vibe%20Coder%20Learning%20SEO%20%26%20Web%20Dev&descAlignY=62&descSize=18" width="100%" alt="Abdul Hadi Header" />
+  <img src="assets/banner.png" width="100%" alt="Abdul Hadi — who do you look for! but the man in the mirror is staring at you" />
 </p>
 
 <!-- Animated Typing Tagline -->
