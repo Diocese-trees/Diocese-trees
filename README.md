@@ -113,6 +113,10 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 | **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
 
 ### Community, Past Projects & Artist Note
+- **Advegen:** **[advegen/advegen-main](https://github.com/advegen/advegen-main)** · [Live Site](https://advegen.github.io/advegen-main/) · [Docs](https://github.com/advegen/advegen-documentation) (strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks)
+  <br />
+  <a href="https://advegen.github.io/advegen-main/"><img src="https://img.shields.io/badge/Advegen-Live%20Site-43225E?style=flat-square&logo=githubpages&logoColor=white" alt="Advegen Live" /></a>
+  <a href="https://github.com/advegen"><img src="https://img.shields.io/badge/Org-advegen-43225E?style=flat-square&logo=github&logoColor=white" alt="Advegen GitHub Org" /></a>
 - **Community Builder:** **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)** · [Live Site](https://diocese-trees.github.io/the-creative-nexus/) (a community site currently looking for care; hand-written 11-page static site, no build step, light/dark themes)
 - **Elite:** Mentioned from my GitHub work and ongoing experiments
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
