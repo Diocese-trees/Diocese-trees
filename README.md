@@ -27,11 +27,17 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 **Direction:** Future AI-Assisted, then Technical Product Designer.
 
-**Future Core Focus:** Marketing · People Management · Corporate Leadership · Event Marketing
-
 **Mission:** To be a market leader in any market I operate in for service, quality & speed.
-
 **Vision:** To support anyone with an idea without thinking or making them realize there's a cheerleader.
+
+### Future Core Focus
+
+| Focus Area | Track |
+| :--- | :--- |
+| **Marketing** | Strategy, positioning, storytelling, and demand |
+| **People Management** | Building, aligning, and supporting small teams |
+| **Corporate Leadership** | Decision-making, operations, and ownership |
+| **Event Marketing** | End-to-end promotion, rooms, and community signups |
 
 ---
 
@@ -128,15 +134,24 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 
 ---
 
-## 🧩 Other Things I've Built
+## 🧩 Today's Claude Skills, Tomorrow a Software
 
-### AI Skills, Writing & Outreach Tools
-| Tool | What It Does | Links |
-| :--- | :--- | :--- |
-| **Brandvegen** | Building as a cohort for branding (plus the 30-day personal branding, LinkedIn copy, and plain-text cold outreach skill). | [Main](https://github.com/Diocese-trees/Brandvegen) · [Claude Build](https://github.com/Diocese-trees/Brandvegen-Claudette) |
-| <img src="https://raw.githubusercontent.com/Diocese-trees/texter/main/assets/logo.svg" width="22" align="absmiddle" alt="Texter" /> **Texter** | Voice-imprint & AI humanizer skill (US, UK, PK-Hybrid registers, fact-locking, OCR cleanup). | [Repo & Downloads](https://github.com/Diocese-trees/texter) |
-| **Akinfred** | Dry-witted, fact-locked Master CV & job-application skill written in pure Markdown. | [Repo](https://github.com/Diocese-trees/akinfred) |
-| **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/Diocese-trees/Brandvegen"><h1>❓</h1><strong>Brandvegen</strong></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/Diocese-trees/texter"><img src="https://raw.githubusercontent.com/Diocese-trees/texter/main/assets/logo.svg" width="48" alt="Texter" /><br /><br /><strong>Texter</strong></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/Diocese-trees/akinfred"><h1>❓</h1><strong>Akinfred</strong></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/Diocese-trees/Cyphograph"><h1>❓</h1><strong>Cyphograph</strong></a>
+    </td>
+  </tr>
+</table>
 
 ### Community, Ecosystem & Past Projects
 | Project | Role & Summary | Links |
@@ -176,21 +191,9 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
   <img src="https://skillicons.dev/icons?i=python,flask,nodejs,git,github,vercel&theme=dark" alt="Backend and Deployment Stack" />
 </p>
 
-### Marketing Core
-- Content Strategist
-- Content Planning
-- Corporate Communication
-- Social Media Marketing
-- Short-form Content Creation (end to end)
-- Event Marketing
+**Marketing Core:** Content Strategist · Content Planning · Corporate Communication · Social Media Marketing · Short-form Content Creation (end to end) · Event Marketing
 
-### Want to Learn in the Near Future
-- Web development with any one library from scratch
-- SEO with AEO & GEO
-- AI engineering via code
-- AI Workflows
-- Figma after 6 to 8 years (big maybe)
-- Video editing on DaVinci (if bothered)
+**Want to Learn:** Web dev from scratch (any one library) · SEO with AEO & GEO · AI engineering via code · AI Workflows · Figma after 6 to 8 years (big maybe) · Video editing on DaVinci (if bothered)
 
 ---
 
