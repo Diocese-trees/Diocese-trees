@@ -22,6 +22,10 @@
 
 I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+ event signups) who writes honest copy and tells stories through small, live experiments. Right now I'm **vibe coding** real web tools and AI skills with **Antigravity, Qoder, Freebuff, and Gemini** while steadily learning **SEO and web development** from the ground up.
 
+**Direction:** Future AI-Assisted, then Technical Product Designer.
+
+**Future Core Focus:** Marketing · People Management · Corporate Leadership · Event Marketing
+
 ---
 
 ## 🧭 Passion Problem Statement
@@ -122,13 +126,19 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 ### AI Skills, Writing & Outreach Tools
 | Tool | What It Does | Links |
 | :--- | :--- | :--- |
-| **Brandvegen** | 30-day personal branding, LinkedIn copy, and plain-text cold outreach skill (Job & Client tracks). | [Main](https://github.com/Diocese-trees/Brandvegen) · [Claude Build](https://github.com/Diocese-trees/Brandvegen-Claudette) |
+| **Brandvegen** | Building as a cohort for branding (plus the 30-day personal branding, LinkedIn copy, and plain-text cold outreach skill). | [Main](https://github.com/Diocese-trees/Brandvegen) · [Claude Build](https://github.com/Diocese-trees/Brandvegen-Claudette) |
 | <img src="https://raw.githubusercontent.com/Diocese-trees/texter/main/assets/logo.svg" width="22" align="absmiddle" alt="Texter" /> **Texter** | Voice-imprint & AI humanizer skill (US, UK, PK-Hybrid registers, fact-locking, OCR cleanup). | [Repo & Downloads](https://github.com/Diocese-trees/texter) |
 | **Akinfred** | Dry-witted, fact-locked Master CV & job-application skill written in pure Markdown. | [Repo](https://github.com/Diocese-trees/akinfred) |
 | **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
 
-### Community & Past Projects
-- **Community Builder:** **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)** · [Live Site](https://diocese-trees.github.io/the-creative-nexus/) (a community site currently looking for care; hand-written 11-page static site, no build step, light/dark themes, plus the **ELITE** sub-brand)
+### Community, Ecosystem & Past Projects
+| Project | Role & Summary | Links |
+| :--- | :--- | :--- |
+| **Advegen** | One of my main websites. Strategy-led branding studio behind Brandvegen, built as a deliberately small static site with zero frameworks. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
+| **The Creative Nexus (TCN)** | Community builder with a community site currently looking for care. Hand-written 11-page static site, no build step, light/dark themes. | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| **ELITE** | Sub-brand inside The Creative Nexus, built on its own Teal Tether visual system. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| **Alfaaz** | Helping Alfaaz being built alongside the core initiatives. | Active build |
+
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
 
 ---
