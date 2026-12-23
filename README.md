@@ -24,7 +24,7 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 ---
 
-## 🧭 Passion Problem Statement *(Not a Project)*
+## 🧭 Passion Problem Statement
 
 ### **D I S C R E E T**
 
@@ -39,7 +39,7 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 > *Career advice is not the problem. Direction is.*
 
-**D I S C R E E T** is a career-building initiative (*from learner, by learners*) operating across schools, colleges, online spaces, and ongoing projects. Built as a 12-page interactive dossier, a 28-member collective, and a live roadmap engine.
+**D I S C R E E T** is a passion project being built with a closed-off team of **Dream 11** (aka the Dream Team). The live website is up, though it needs an update as we keep refining the work.
 
 <p align="left">
   <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Live%20Site-D%20I%20S%20C%20R%20E%20E%20T-111827?style=flat-square&logo=githubpages&logoColor=white" alt="D I S C R E E T Live" /></a>
@@ -53,7 +53,9 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 ## 🛠️ Portfolio That Needs Fixing
 
 ### **DECIPHER: Interactive Portfolio (Work in Progress)**
-My personal portfolio is bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light, Dark, and True AMOLED themes. The engine is live, **but it still needs fixing**: campaign photos, reel thumbnails, achievement badges, and full case-study writeups are actively being filled in.
+My personal portfolio is a stark difference from my actual CV, and it clearly needs support and active feedback. My ambition is to mimic the old DVD visuals of *The Matrix* franchise alongside my uncooked idea of **Decipher**, the answer to my problem statement **D I S C R E E T**.
+
+It is bilingual (**English + Urdu RTL**), keyboard-first (`Ctrl+K`), with Light, Dark, and True AMOLED themes. The engine is live, while campaign photos, reel thumbnails, achievement badges, and full case-study writeups are still being worked through.
 
 <p align="left">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Live%20Build-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Portfolio" /></a>
@@ -89,8 +91,9 @@ My personal portfolio is bilingual (**English + Urdu RTL**), keyboard-first (`Ct
         </picture>
       </a>
       <br /><br />
-      <strong>EmploStart (by Emplowise)</strong><br />
-      6 permanently free, offline-first career tools: ATS resume checker, pivot planner, interview prep &amp; more.<br /><br />
+      <strong>EmploStart (Biggest Project)</strong><br />
+      <em>"The job market is the problem, you are not."</em><br />
+      A cross-device platform designed to help you career pivot, plan, and prepare with a system that works, no guesses.<br /><br />
       <a href="https://emplostart.vercel.app/"><img src="https://img.shields.io/badge/Live-emplostart.vercel.app-065f46?style=flat-square" alt="EmploStart Live" /></a>
       <a href="https://github.com/Diocese-trees/EmploStart"><img src="https://img.shields.io/badge/App-Repo-1f2937?style=flat-square&logo=github" alt="EmploStart Repo" /></a>
     </td>
@@ -109,9 +112,11 @@ My personal portfolio is bilingual (**English + Urdu RTL**), keyboard-first (`Ct
 | **Akinfred** | Dry-witted, fact-locked Master CV & job-application skill written in pure Markdown. | [Repo](https://github.com/Diocese-trees/akinfred) |
 | **Cyphograph** | Reverse-humanizer & forensic writing analyzer with a zero-dependency Python stylometric engine. | [Repo](https://github.com/Diocese-trees/Cyphograph) |
 
-### Community & Web Experiments
+### Community, Past Projects & Artist Note
 - **[The Creative Nexus (TCN)](https://github.com/Diocese-trees/the-creative-nexus)**: Hand-written 11-page static website for a Karachi creative & networking ecosystem (no build step, light/dark themes) · [Live Site](https://diocese-trees.github.io/the-creative-nexus/)
-- **Earlier Python Experiments**: [Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI (MinMax)](https://github.com/Diocese-trees/red-blue_nimgame)
+- **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
+
+> *Side note: I'm an artist through and through, working across visual arts (graphic design in Canva and design language), acting, writing, and poetry, including some voice artist work done without any use of AI.*
 
 ---
 
@@ -128,8 +133,21 @@ My personal portfolio is bilingual (**English + Urdu RTL**), keyboard-first (`Ct
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,python,git,github,vercel&theme=dark" alt="Web Dev & Tools Learning Stack" />
 </p>
 
-- **Marketing Core:** Copywriting · Brand Positioning · Content Strategy · Cold Outreach · Community Events
-- **Slowly Learning:** Technical & On-Page SEO · Semantic HTML/CSS · JavaScript · Static & React Deployments
+### Marketing Core
+- Content Strategist
+- Content Planning
+- Corporate Communication
+- Social Media Marketing
+- Short-form Content Creation (end to end)
+- Event Marketing
+
+### Learning at a Snail's Pace
+- Web development with any one library from scratch
+- SEO with AEO & GEO
+- AI engineering via code
+- AI Workflows
+- Figma after 6 to 8 years (big maybe)
+- Video editing on DaVinci (if bothered)
 
 ---
 
