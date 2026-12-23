@@ -41,7 +41,7 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 ---
 
-## 🧭 Passion Problem Statement
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Passion Problem Statement
 
 ### **D I S C R E E T**
 
@@ -67,7 +67,7 @@ I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+
 
 ---
 
-## 🛠️ Portfolio That Needs Fixing
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Portfolio That Needs Fixing
 
 ### **DECIPHER: Interactive Portfolio (Work in Progress)**
 My personal portfolio is a stark difference from my actual CV, and it clearly needs support and active feedback. My ambition is to mimic the old DVD visuals of *The Matrix* franchise alongside my uncooked idea of **Decipher**, the answer to my problem statement **D I S C R E E T**.
@@ -82,7 +82,7 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 ---
 
-## 🚀 Startup
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Startup
 
 <table>
   <tr>
@@ -119,7 +119,7 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 ---
 
-## 🌐 Website: Advegen
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%2343225E" width="20" align="absmiddle" alt="" /> Website: Advegen
 
 ### **Advegen**
 > *Strategy-led branding, built as a deliberately small static site.*
@@ -134,21 +134,21 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 
 ---
 
-## 🧩 Today's Claude Skills, Tomorrow a Software
+## <img src="https://api.iconify.design/lucide/puzzle.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Today's Claude Skills, Tomorrow a Software
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://github.com/Diocese-trees/Brandvegen"><h1>❓</h1><strong>Brandvegen</strong></a>
+      <a href="https://github.com/Diocese-trees/Brandvegen"><img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="40" alt="Brandvegen" /><br /><br /><strong>Brandvegen</strong></a>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Diocese-trees/texter"><img src="https://raw.githubusercontent.com/Diocese-trees/texter/main/assets/logo.svg" width="48" alt="Texter" /><br /><br /><strong>Texter</strong></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/Diocese-trees/akinfred"><h1>❓</h1><strong>Akinfred</strong></a>
+      <a href="https://github.com/Diocese-trees/akinfred"><img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="40" alt="Akinfred" /><br /><br /><strong>Akinfred</strong></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/Diocese-trees/Cyphograph"><h1>❓</h1><strong>Cyphograph</strong></a>
+      <a href="https://github.com/Diocese-trees/Cyphograph"><img src="https://api.iconify.design/lucide/help-circle.svg?color=%23DC2626" width="40" alt="Cyphograph" /><br /><br /><strong>Cyphograph</strong></a>
     </td>
   </tr>
 </table>
@@ -166,7 +166,7 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 
 ---
 
-## ⚡ Tool Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Tool Stack
 
 ### Everyday Work & Design Stack
 - Google Workspace
@@ -198,7 +198,7 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 
 ---
 
-## 📊 GitHub Activity
+## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&theme=transparent&title_color=0F766E&icon_color=DC2626&text_color=9ca3af&border_color=000000" height="165" alt="GitHub Stats" />
