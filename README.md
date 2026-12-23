@@ -3,10 +3,10 @@
   <img src="assets/banner.png" width="100%" alt="Abdul Hadi: who do you look for! but the man in the mirror is staring at you" />
 </p>
 
-<!-- Animated Typing Tagline -->
+<!-- Animated Typing Tagline (Bebas Neue + Brand Teal) -->
 <p align="center">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Marketer+by+design%2C+storyteller+by+habit.;Slowly+learning+SEO+%26+web+dev+in+public.;Vibe+coding+with+Antigravity%2C+Qoder%2C+Freebuff+%26+Gemini.;Building+Emplowise+%26+D+I+S+C+R+E+E+T+from+Karachi." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=400&size=28&duration=3200&pause=1000&color=0F766E&center=true&vCenter=true&width=760&lines=I'm+a+marketer+by+design%2C+but+storyteller+by+passion.;Dani+is+a+jack+of+all+trades+and+master+of+none;that+can+outperform+a+master+of+one.;Building+Emplowise%2C+Advegen+%26+D+I+S+C+R+E+E+T." alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
   <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Startup-Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
   <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Problem%20Statement-D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="D I S C R E E T" /></a>
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-WIP%20Build-d97706?style=for-the-badge&logo=vite&logoColor=white" alt="Portfolio WIP" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-0f172a?style=for-the-badge&logo=googlemaps&logoColor=10b981" alt="Karachi, Pakistan" />
+  <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-000000?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Karachi, Pakistan" />
 </p>
 
 <br />
@@ -180,13 +180,13 @@ Nine routes, zero frameworks, flat purple `#43225E` visual language, and light/d
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&theme=transparent&title_color=10b981&icon_color=10b981&text_color=9ca3af&border_color=374151" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&theme=transparent&title_color=10b981&text_color=9ca3af&border_color=374151" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&theme=transparent&title_color=0F766E&icon_color=DC2626&text_color=9ca3af&border_color=000000" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&theme=transparent&title_color=0F766E&text_color=9ca3af&border_color=000000" height="165" alt="Top Languages" />
 </p>
 
-<!-- Animated Footer Wave -->
+<!-- Animated Footer Wave (Brand Palette: Black, Teal, Emerald) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:065f46,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:065F46&height=100&section=footer" width="100%" alt="Footer Wave" />
 </p>
 
 > *Side note: I'm an artist through and through, working across visual arts (graphic design in Canva and design language), acting, writing, and poetry, including some voice artist work done without any use of AI.*
