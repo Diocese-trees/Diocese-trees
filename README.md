@@ -23,12 +23,13 @@
 
 <br />
 
-I'm **Abdul Hadi**, a Karachi-based marketer (3+ years, 31k+ organic views, 700+ event signups) who writes honest copy and tells stories through small, live experiments. Right now I'm **vibe coding** real web tools and AI skills with **Antigravity, Qoder, Freebuff, and Gemini** while steadily learning **SEO and web development** from the ground up.
+I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+ organic views, 40+ successful events).  I write and draft stories that connect with your audience. Right now I'm **vibe coding** web tools and testing the false claims of AI with **Antigravity, Qoder, Freebuff, and Gemini** while at a snail's paec  learning **SEO and web development** from the ground up.
 
-**Direction:** Future AI-Assisted, then Technical Product Designer.
+**Direction:** Currently an AI-Assisted Developer, then Technical Product Designer with actual technical expertise.
 
-**Mission:** To be a market leader in any market I operate in for service, quality & speed.
-**Vision:** To support anyone with an idea without thinking or making them realize there's a cheerleader.
+**Mission:** To be a market leader in any market I operate in for delivering unbeatable service, quality & speed.
+
+**Vision:** To support anyone with an idea without thinking twice or them realizing there's someone helping them.
 
 ### Future Core Focus
 
