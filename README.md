@@ -16,7 +16,7 @@
 <!-- Quick Action Badges -->
 <p align="center">
   <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Startup-Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
-  <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Problem%20Statement-D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="D I S C R E E T" /></a>
+  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/Problem%20Statement-D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-WIP%20Build-d97706?style=for-the-badge&logo=vite&logoColor=white" alt="Portfolio WIP" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-000000?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Karachi, Pakistan" />
 </p>
@@ -47,7 +47,7 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 ### **D I S C R E E T**
 
 <p align="left">
-  <a href="https://diocese-trees.github.io/discreet/">
+  <a href="https://growth-discreet.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/discreet-logo-dark.jpg">
       <img src="assets/discreet-logo-light.jpg" alt="D I S C R E E T" width="140">
@@ -60,7 +60,8 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 **D I S C R E E T** is a passion project being built with a closed-off team of **Dream 11** (aka the Dream Team). The live website is up, though it needs an update as we keep refining the work.
 
 <p align="left">
-  <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Live%20Site-D%20I%20S%20C%20R%20E%20E%20T-111827?style=flat-square&logo=githubpages&logoColor=white" alt="D I S C R E E T Live" /></a>
+  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/Live%20Site-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="D I S C R E E T Vercel" /></a>
+  <a href="https://diocese-trees.github.io/discreet/"><img src="https://img.shields.io/badge/Mirror-GitHub%20Pages-111827?style=flat-square&logo=githubpages&logoColor=white" alt="D I S C R E E T Mirror" /></a>
   <a href="https://github.com/Diocese-trees/discreet"><img src="https://img.shields.io/badge/Repo-discreet-374151?style=flat-square&logo=github&logoColor=white" alt="discreet repo" /></a>
   <a href="https://diocese-trees.github.io/discreet-documentation/"><img src="https://img.shields.io/badge/Read-Documentation-4b5563?style=flat-square&logo=readthedocs&logoColor=white" alt="Documentation" /></a>
   <a href="https://diocese-trees.github.io/discreet-resources/"><img src="https://img.shields.io/badge/Open-Brand%20Resources-6b7280?style=flat-square&logo=figma&logoColor=white" alt="Resources" /></a>
@@ -98,9 +99,9 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
       <strong>Emplowise</strong><br />
       <em>"Manage talent, resources &amp; prospects."</em><br />
       Helping SMEs &amp; startups manage human capital strategically with expert advice.<br /><br />
-      <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Live-emplowise.vercel.app-065f46?style=flat-square" alt="Emplowise Live" /></a>
-      <a href="https://github.com/Diocese-trees/Emplowise-Website-Phase-I"><img src="https://img.shields.io/badge/Site-Repo-1f2937?style=flat-square&logo=github" alt="Site Repo" /></a>
-      <a href="https://github.com/Diocese-trees/Emplowise-Docs"><img src="https://img.shields.io/badge/Brand%20Kit-Docs-1f2937?style=flat-square&logo=github" alt="Docs Repo" /></a>
+      <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Emplowise Vercel" /></a>
+      <a href="https://github.com/Diocese-trees/Emplowise-Website-Phase-I"><img src="https://img.shields.io/badge/Site-Repo-1f2937?style=flat-square&logo=github&logoColor=white" alt="Site Repo" /></a>
+      <a href="https://github.com/Diocese-trees/Emplowise-Docs"><img src="https://img.shields.io/badge/Brand%20Kit-Docs-1f2937?style=flat-square&logo=github&logoColor=white" alt="Docs Repo" /></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://emplostart.vercel.app/">
@@ -113,8 +114,8 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
       <strong>EmploStart (Biggest Project)</strong><br />
       <em>"The job market is the problem, you are not."</em><br />
       A cross-device platform to career pivot, plan, and prepare with a system that works.<br /><br />
-      <a href="https://emplostart.vercel.app/"><img src="https://img.shields.io/badge/Live-emplostart.vercel.app-065f46?style=flat-square" alt="EmploStart Live" /></a>
-      <a href="https://github.com/Diocese-trees/EmploStart"><img src="https://img.shields.io/badge/App-Repo-1f2937?style=flat-square&logo=github" alt="EmploStart Repo" /></a>
+      <a href="https://emplostart.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="EmploStart Vercel" /></a>
+      <a href="https://github.com/Diocese-trees/EmploStart"><img src="https://img.shields.io/badge/App-Repo-1f2937?style=flat-square&logo=github&logoColor=white" alt="EmploStart Repo" /></a>
     </td>
   </tr>
 </table>
