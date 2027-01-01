@@ -3,23 +3,21 @@
   <img src="assets/banner.png" width="100%" alt="Abdul Hadi: who do you look for! but the man in the mirror is staring at you" />
 </p>
 
-<!-- Animated Typing Tagline (Dark: Teal | Light: Red) -->
+<!-- Animated Typing Tagline (Dark: Teal | Light: Red | IBM Plex Mono) -->
 <p align="center">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=3600&pause=2400&color=0F766E&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" />
-      <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=3600&pause=2400&color=DC2626&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=3600&pause=2400&color=0F766E&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" />
+      <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=3600&pause=2400&color=DC2626&center=true&vCenter=true&width=900&lines=I'm+a+Marketer+by+Design%2C+but+Storyteller+by+PASSION.;Dani+is+a+jack+of+all+trades+and+MASTER+of+none%2C;that+can+OUTPERFORM+a+master+of+one.;Building+Emplowise+%26+EmploStart;Master+of+Gray+with+D+I+S+C+R+E+E+T;An+ecosystem+showing+millennials+what+GenZ+needs+to+do;Kicking+incompetence+into+goal+posts+since+21;24%2F7+Hot+Tea+Required+(Cold+Tea+%26+Cold+Coffee+stay+out);CIPRIS+my+main+dream%2C+goal+and+focus;Who+do+you+look+for+when+the+man+in+the+mirror+is+looking+for+you;Self+Actualization+is+not+a+myth" alt="Typing SVG" />
     </picture>
   </a>
 </p>
 
 <!-- Quick Action Badges -->
 <p align="center">
-  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Startup-Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
-  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/Problem%20Statement-D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
-  <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-WIP%20Build-d97706?style=for-the-badge&logo=vite&logoColor=white" alt="Portfolio WIP" /></a>
-  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-With%20Me-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-000000?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Karachi, Pakistan" />
+  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
+  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
 </p>
 
 <br />
@@ -141,30 +139,6 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 
 ---
 
-## <img src="https://api.iconify.design/lucide/globe.svg?color=%2343225E" width="20" align="absmiddle" alt="" /> Website: Advegen
-
-<p align="left">
-  <a href="https://advegen.github.io/advegen-main/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg">
-      <img src="assets/advegen-mark-light.jpg" alt="Advegen" height="72">
-    </picture>
-  </a>
-</p>
-
-### **Advegen**
-> *Branding built on strategy. We do what we say.*
-
-I built the base for our team to create our website as a selling point and proof of work. One of my main websites, and the studio behind **Brandvegen**.
-
-<p align="left">
-  <a href="https://advegen.github.io/advegen-main/"><img src="https://img.shields.io/badge/Advegen-Live%20Site-43225E?style=flat-square&logo=githubpages&logoColor=white" alt="Advegen Live" /></a>
-  <a href="https://github.com/advegen/advegen-main"><img src="https://img.shields.io/badge/Repo-advegen--main-43225E?style=flat-square&logo=github&logoColor=white" alt="Advegen Repo" /></a>
-  <a href="https://github.com/advegen/advegen-documentation"><img src="https://img.shields.io/badge/Docs-advegen--documentation-43225E?style=flat-square&logo=readthedocs&logoColor=white" alt="Advegen Docs" /></a>
-</p>
-
----
-
 ## <img src="https://api.iconify.design/lucide/puzzle.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> My Custom Skills
 
 <table>
@@ -187,7 +161,6 @@ I built the base for our team to create our website as a selling point and proof
 ### What I'm Building
 | Mark | Project / Website | Role & Summary | Links |
 | :---: | :--- | :--- | :--- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** Branding built on strategy. Built the base for our team to create our website as a selling point and proof of work. We do what we say. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** A support system that redefines community by tying industry gaps, supporting in multiple ways, and being there for you when others are "fake busy." | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Organic Campaigns" width="44"></picture> | **TCN Organic Campaigns** | **Project.** Admin panel and front end to create "I'm attending" posters, after-event visual collateral, and registration sign-ups. | [`Diocese-trees/organic-campaigns-tcn`](https://github.com/Diocese-trees/organic-campaigns-tcn) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Reflections" width="44"></picture> | **TCN Reflections** | **Project.** Interactive web app for campaign participation like New Year carousel designs that boost personal profiles and branding. | [`Diocese-trees/the-creative-nexus-reflections`](https://github.com/Diocese-trees/the-creative-nexus-reflections) |
@@ -197,6 +170,7 @@ I built the base for our team to create our website as a selling point and proof
 ### Projects I'm Collaborating With
 | Mark | Project | Role & Summary | Links |
 | :---: | :--- | :--- | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** Branding built on strategy. Built the base for our team to create our website as a selling point and proof of work. We do what we say. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
 | <img src="https://raw.githubusercontent.com/Diocese-trees/Brandvegen/main/assets/brandvegen-logo.jpeg" width="36" alt="Brandvegen"> | **Brandvegen** | The key to becoming a brand marketer or adding a branding touch to your digital marketing portfolio. | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
 
 ### Past Projects
