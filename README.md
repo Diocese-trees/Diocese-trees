@@ -238,10 +238,22 @@ Earlier vibe-coded Python projects built for a data analytics internship ([Flask
 
 ## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&theme=transparent&title_color=0F766E&icon_color=DC2626&text_color=9ca3af&border_color=000000" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&theme=transparent&title_color=0F766E&text_color=9ca3af&border_color=000000" height="165" alt="Top Languages" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="55%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0F766E&icon_color=DC2626&text_color=c9d1d9" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0F766E&icon_color=DC2626&text_color=24292f" width="100%" alt="GitHub Stats" />
+      </picture>
+    </td>
+    <td align="center" width="45%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=0d1117&title_color=0F766E&text_color=c9d1d9" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F766E&text_color=24292f" width="100%" alt="Top Languages" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <!-- Animated Footer Wave (Brand Palette: Black, Teal, Emerald) -->
 <p align="center">
