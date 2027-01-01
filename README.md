@@ -13,11 +13,11 @@
   </a>
 </p>
 
-<!-- Quick Action Badges (Rectangular, Brand Palette) -->
+<!-- Quick Action Badges (No Triangles, Brand Palette) -->
 <p align="center">
-  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Emplowise-065F46?style=flat-square&logo=vercel&logoColor=white" alt="Emplowise" /></a>
-  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/D%20I%20S%20C%20R%20E%20E%20T-000000?style=flat-square&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
-  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
+  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Emplowise-065F46?style=for-the-badge&logo=github&logoColor=065F46" alt="Emplowise" /></a>
+  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/D%20I%20S%20C%20R%20E%20E%20T-000000?style=for-the-badge&logo=github&logoColor=000000" alt="D I S C R E E T" /></a>
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-0F766E?style=for-the-badge&logo=github&logoColor=0F766E" alt="Connect with Abdul Hadi" /></a>
 </p>
 
 <br />
@@ -30,15 +30,21 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 
 **Vision:** To support anyone with an idea without thinking twice or them realizing there's someone helping them.
 
-### Future Core Focus
+### My Core
 
 ```mermaid
-flowchart LR
-    Core["Future Core Focus"]
-    Core --> M["Marketing<br/>Strategy · Copywriting · Storytelling · Content Creation · Growth"]
-    Core --> P["People Management<br/>Building · Aligning · Leading · Training Teams"]
-    Core --> C["Corporate Leadership<br/>Decisions · Operations · Ownership · Alliances · Planning"]
-    Core --> E["Event Marketing<br/>Curation · Planning · Management · Outreach · Vendors"]
+flowchart TD
+    Core["MY CORE"]
+    Core --> M["Marketing<br/>Strategy · Copywriting · Storytelling<br/>Content Creation · Growth"]
+    Core --> P["People Management<br/>Building · Aligning<br/>Leading · Training Teams"]
+    Core --> C["Corporate Leadership<br/>Decisions · Operations · Ownership<br/>Alliances · Planning"]
+    Core --> E["Event Marketing<br/>Curation · Planning · Management<br/>Outreach · Vendors"]
+
+    style Core fill:#000000,stroke:#FACC15,stroke-width:2px,color:#FFFFFF
+    style M fill:#0F766E,stroke:#0D9488,stroke-width:1px,color:#FFFFFF
+    style P fill:#065F46,stroke:#10B981,stroke-width:1px,color:#FFFFFF
+    style C fill:#DC2626,stroke:#EF4444,stroke-width:1px,color:#FFFFFF
+    style E fill:#111827,stroke:#FACC15,stroke-width:1px,color:#FACC15
 ```
 
 ---
@@ -55,8 +61,6 @@ flowchart LR
     </picture>
   </a>
 </p>
-
-> *Career advice is not the problem. Direction is.*
 
 **D I S C R E E T** is a passion project being built with a closed-off team of **Dream 11** (aka the Dream Team). The live website is up, though it needs an update as we keep refining the work.
 
@@ -161,11 +165,41 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
 </table>
 
 ### What I'm Building
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://diocese-trees.github.io/the-creative-nexus/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png">
+          <img src="assets/tcn-logo-light.png" alt="The Creative Nexus" width="60">
+        </picture>
+        <br /><br /><strong>The Creative Nexus (Main Site)</strong>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Diocese-trees/organic-campaigns-tcn">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png">
+          <img src="assets/tcn-logo-light.png" alt="TCN Organic Campaigns" width="48">
+        </picture>
+        <br /><br /><strong>TCN Organic Campaigns</strong>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Diocese-trees/the-creative-nexus-reflections">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png">
+          <img src="assets/tcn-logo-light.png" alt="TCN Reflections" width="48">
+        </picture>
+        <br /><br /><strong>TCN Reflections</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
 | Mark | Project / Website | Role & Summary | Links |
 | :---: | :--- | :--- | :--- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** A support system that redefines community by tying industry gaps, supporting in multiple ways, and being there for you when others are "fake busy." | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Organic Campaigns" width="44"></picture> | **TCN Organic Campaigns** | **Project.** Admin panel and front end to create "I'm attending" posters, after-event visual collateral, and registration sign-ups. | [`Diocese-trees/organic-campaigns-tcn`](https://github.com/Diocese-trees/organic-campaigns-tcn) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Reflections" width="44"></picture> | **TCN Reflections** | **Project.** Interactive web app for campaign participation like New Year carousel designs that boost personal profiles and branding. | [`Diocese-trees/the-creative-nexus-reflections`](https://github.com/Diocese-trees/the-creative-nexus-reflections) |
 | <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Lead with an example and become the change you want to reform in your surroundings. A well-structured cohort to build a career in social entrepreneurship and advocate for causes larger than your life. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="28" alt="Alfaaz"> | **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
 
