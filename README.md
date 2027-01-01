@@ -242,14 +242,14 @@ Earlier vibe-coded Python projects built for a data analytics internship ([Flask
   <tr>
     <td align="center" width="55%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0F766E&icon_color=DC2626&text_color=c9d1d9" />
-        <img src="https://github-readme-stats.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0F766E&icon_color=DC2626&text_color=24292f" width="100%" alt="GitHub Stats" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0F766E&icon_color=DC2626&text_color=c9d1d9" />
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=Diocese-trees&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0F766E&icon_color=DC2626&text_color=24292f" width="100%" alt="GitHub Stats" />
       </picture>
     </td>
     <td align="center" width="45%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=0d1117&title_color=0F766E&text_color=c9d1d9" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F766E&text_color=24292f" width="100%" alt="Top Languages" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=0d1117&title_color=0F766E&text_color=c9d1d9" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Diocese-trees&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F766E&text_color=24292f" width="100%" alt="Top Languages" />
       </picture>
     </td>
   </tr>
