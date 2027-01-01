@@ -101,28 +101,38 @@ It is just a portfolio to be updated as my skills increase. Right now it is a me
       <a href="https://emplowise.vercel.app/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-dark.png">
-          <img src="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-light.png" alt="Emplowise" height="60">
+          <img src="https://raw.githubusercontent.com/Diocese-trees/Emplowise-Website-Phase-I/main/docs/media/logo-readme-light.png" alt="Emplowise" height="48">
         </picture>
       </a>
-      <br /><br />
-      <strong>Emplowise</strong><br />
-      <em>"Manage talent, resources &amp; prospects."</em><br />
-      Helping SMEs &amp; startups manage human capital strategically with expert advice.<br /><br />
-      <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Emplowise Vercel" /></a>
-      <a href="https://github.com/Diocese-trees/Emplowise-Website-Phase-I"><img src="https://img.shields.io/badge/Site-Repo-1f2937?style=flat-square&logo=github&logoColor=white" alt="Site Repo" /></a>
-      <a href="https://github.com/Diocese-trees/Emplowise-Docs"><img src="https://img.shields.io/badge/Brand%20Kit-Docs-1f2937?style=flat-square&logo=github&logoColor=white" alt="Docs Repo" /></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://emplostart.vercel.app/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-reverse-1200.png">
-          <img src="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-primary-1200.png" alt="EmploStart" height="60">
+          <img src="https://raw.githubusercontent.com/Diocese-trees/EmploStart/main/assets/img/logo-emplostart-primary-1200.png" alt="EmploStart" height="48">
         </picture>
       </a>
-      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Emplowise</strong><br />
+      <em>"Manage talent, resources &amp; prospects."</em><br /><br />
+      Helping SMEs &amp; startups manage human capital strategically with expert advice.
+    </td>
+    <td width="50%" align="center" valign="top">
       <strong>EmploStart (Biggest Project)</strong><br />
-      <em>"The job market is the problem, you are not."</em><br />
-      A cross-device platform to career pivot, plan, and prepare with a system that works.<br /><br />
+      <em>"The job market is the problem, you are not."</em><br /><br />
+      A cross-device platform to career pivot, plan, and prepare with a system that works.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Emplowise Vercel" /></a>
+      <a href="https://github.com/Diocese-trees/Emplowise-Website-Phase-I"><img src="https://img.shields.io/badge/Site-Repo-1f2937?style=flat-square&logo=github&logoColor=white" alt="Site Repo" /></a>
+      <a href="https://github.com/Diocese-trees/Emplowise-Docs"><img src="https://img.shields.io/badge/Brand%20Kit-Docs-1f2937?style=flat-square&logo=github&logoColor=white" alt="Docs Repo" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
       <a href="https://emplostart.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="EmploStart Vercel" /></a>
       <a href="https://github.com/Diocese-trees/EmploStart"><img src="https://img.shields.io/badge/App-Repo-1f2937?style=flat-square&logo=github&logoColor=white" alt="EmploStart Repo" /></a>
     </td>
@@ -160,7 +170,7 @@ I built the base for our team to create our website as a selling point and proof
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://github.com/Diocese-trees/Brandvegen"><img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="40" alt="Brandvegen" /><br /><br /><strong>Brandvegen</strong></a>
+      <a href="https://github.com/Diocese-trees/Brandvegen"><img src="https://raw.githubusercontent.com/Diocese-trees/Brandvegen/main/assets/brandvegen-logo.jpeg" width="48" alt="Brandvegen" /><br /><br /><strong>Brandvegen</strong></a>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Diocese-trees/texter"><img src="https://raw.githubusercontent.com/Diocese-trees/texter/main/assets/logo.svg" width="48" alt="Texter" /><br /><br /><strong>Texter</strong></a>
@@ -182,7 +192,7 @@ I built the base for our team to create our website as a selling point and proof
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Organic Campaigns" width="44"></picture> | **TCN Organic Campaigns** | **Project.** Admin panel and front end to create "I'm attending" posters, after-event visual collateral, and registration sign-ups. | [`Diocese-trees/organic-campaigns-tcn`](https://github.com/Diocese-trees/organic-campaigns-tcn) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Reflections" width="44"></picture> | **TCN Reflections** | **Project.** Interactive web app for campaign participation like New Year carousel designs that boost personal profiles and branding. | [`Diocese-trees/the-creative-nexus-reflections`](https://github.com/Diocese-trees/the-creative-nexus-reflections) |
 | <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Lead with an example and become the change you want to reform in your surroundings. A well-structured cohort to build a career in social entrepreneurship and advocate for causes larger than your life. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
-| <img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="28" alt="Brandvegen"> | **Brandvegen** | **Project.** The key to becoming a brand marketer or adding a branding touch to your digital marketing portfolio. | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
+| <img src="https://raw.githubusercontent.com/Diocese-trees/Brandvegen/main/assets/brandvegen-logo.jpeg" width="36" alt="Brandvegen"> | **Brandvegen** | **Project.** The key to becoming a brand marketer or adding a branding touch to your digital marketing portfolio. | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="28" alt="Alfaaz"> | **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
 
 - **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
