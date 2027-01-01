@@ -13,16 +13,16 @@
   </a>
 </p>
 
-<!-- Quick Action Badges -->
+<!-- Quick Action Badges (Rectangular, Brand Palette) -->
 <p align="center">
-  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
-  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
-  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
+  <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Emplowise-065F46?style=flat-square&logo=vercel&logoColor=white" alt="Emplowise" /></a>
+  <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/D%20I%20S%20C%20R%20E%20E%20T-000000?style=flat-square&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
 </p>
 
 <br />
 
-I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+ organic views, 40+ successful events).  I write and draft stories that connect with your audience. Right now I'm **vibe coding** web tools and testing the false claims of AI with **Antigravity, Qoder, Freebuff, and Gemini** while at a snail's paec  learning **SEO and web development** from the ground up.
+I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+ organic views, 40+ successful events).  I write and draft stories that connect with your audience. Right now I'm **vibe coding** web tools and testing the false claims of AI with **Antigravity and Gemini** while at a snail's pace learning **SEO and web development** from the ground up.
 
 **Direction:** Currently an AI-Assisted Developer, then Technical Product Designer with actual technical expertise.
 
@@ -32,12 +32,14 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 
 ### Future Core Focus
 
-| Focus Area | Track |
-| :--- | :--- |
-| **Marketing** | Strategy, Copywriting, storytelling, Content Creation and Growth |
-| **People Management** | Building, aligning, leading and training teams |
-| **Corporate Leadership** | Decision-making, operations, ownership, alliances, meetings & planning |
-| **Event Marketing** | End-to-end curation, event planning, event management, outreach, vendors |
+```mermaid
+flowchart LR
+    Core["Future Core Focus"]
+    Core --> M["Marketing<br/>Strategy · Copywriting · Storytelling · Content Creation · Growth"]
+    Core --> P["People Management<br/>Building · Aligning · Leading · Training Teams"]
+    Core --> C["Corporate Leadership<br/>Decisions · Operations · Ownership · Alliances · Planning"]
+    Core --> E["Event Marketing<br/>Curation · Planning · Management · Outreach · Vendors"]
+```
 
 ---
 
@@ -188,10 +190,8 @@ Earlier vibe-coded Python projects built for a data analytics internship ([Flask
 
 ### Vibe-Coding Stack (Coding Agents)
 <p align="left">
-  <img src="https://img.shields.io/badge/Antigravity-Coding%20Agent-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Qoder-Coding%20Agent-0ea5e9?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Qoder" />
-  <img src="https://img.shields.io/badge/Freebuff-Coding%20Agent-10b981?style=for-the-badge&logo=lightning&logoColor=white" alt="Freebuff" />
-  <img src="https://img.shields.io/badge/Gemini-AI%20Partner-8b5cf6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Antigravity-Coding%20Agent-6366f1?style=flat-square&logo=google&logoColor=white" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Gemini-AI%20Partner-8b5cf6?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
 
 ### Libraries for Frontend
@@ -204,9 +204,9 @@ Earlier vibe-coded Python projects built for a data analytics internship ([Flask
   <img src="https://skillicons.dev/icons?i=python,flask,nodejs,git,github,vercel&theme=dark" alt="Backend and Deployment Stack" />
 </p>
 
-**Marketing Core:** Content Strategist · Content Planning · Corporate Communication · Social Media Marketing · Short-form Content Creation (end to end) · Event Marketing
+**What I Know Well:** Content Strategist · Content Planning · Corporate Communication · Social Media Marketing · Short-form Content Creation (end to end) · Event Marketing
 
-**Want to Learn:** Web dev from scratch (any one library) · SEO with AEO & GEO · AI engineering via code · AI Workflows · Figma after 6 to 8 years (big maybe) · Video editing on DaVinci (if bothered)
+**What I Want to Master in Future:** Web dev from scratch (any one library) · SEO with AEO & GEO · AI engineering via code · AI Workflows · Figma after 6 to 8 years (big maybe) · Video editing on DaVinci (if bothered)
 
 ---
 
