@@ -165,7 +165,7 @@ I built the base for our team to create our website as a selling point and proof
 
 ---
 
-## <img src="https://api.iconify.design/lucide/puzzle.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Today's Claude Skills, Tomorrow a Software
+## <img src="https://api.iconify.design/lucide/puzzle.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> My Custom Skills
 
 <table>
   <tr>
@@ -184,7 +184,7 @@ I built the base for our team to create our website as a selling point and proof
   </tr>
 </table>
 
-### Community, Ecosystem & Past Projects
+### What I'm Building
 | Mark | Project / Website | Role & Summary | Links |
 | :---: | :--- | :--- | :--- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** Branding built on strategy. Built the base for our team to create our website as a selling point and proof of work. We do what we say. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
@@ -199,7 +199,8 @@ I built the base for our team to create our website as a selling point and proof
 | :---: | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/Diocese-trees/Brandvegen/main/assets/brandvegen-logo.jpeg" width="36" alt="Brandvegen"> | **Brandvegen** | The key to becoming a brand marketer or adding a branding touch to your digital marketing portfolio. | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
 
-- **Past Projects**: Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
+### Past Projects
+Earlier vibe-coded Python projects built for a data analytics internship ([Flask JWT CRUD API](https://github.com/Diocese-trees/flask_api_crud_auth) · [Red-Blue Nim AI](https://github.com/Diocese-trees/red-blue_nimgame) · [Pandas/Matplotlib Analysis](https://github.com/Diocese-trees/Analysis_Matplot-Pandas) · [Chess Endgame Analysis](https://github.com/Diocese-trees/Matplot-Sunburn-King-and-Rook-vs.-King-and-Pawn-) · [CLI To-Do List](https://github.com/Diocese-trees/enhanced_to-do_list))
 
 ---
 
