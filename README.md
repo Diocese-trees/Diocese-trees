@@ -18,6 +18,7 @@
   <a href="https://emplowise.vercel.app/"><img src="https://img.shields.io/badge/Startup-Emplowise-065f46?style=for-the-badge&logo=vercel&logoColor=white" alt="Emplowise" /></a>
   <a href="https://growth-discreet.vercel.app/"><img src="https://img.shields.io/badge/Problem%20Statement-D%20I%20S%20C%20R%20E%20E%20T-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="D I S C R E E T" /></a>
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-WIP%20Build-d97706?style=for-the-badge&logo=vite&logoColor=white" alt="Portfolio WIP" /></a>
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-With%20Me-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Connect with Abdul Hadi" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-000000?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Karachi, Pakistan" />
 </p>
 
@@ -72,12 +73,20 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%230F766E" width="20" align="absmiddle" alt="" /> Portfolio That Needs Fixing
 
 ### **DECIPHER: Interactive Portfolio (Work in Progress)**
+
+<p align="left">
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app">
+    <img src="https://raw.githubusercontent.com/Diocese-trees/portfolio-abdulhadi-workinprogress/main/docs/media/decipher-wordmark-transparent.svg" alt="DECIPHER" height="56" />
+  </a>
+</p>
+
 My personal portfolio is a stark difference from my actual CV, and it clearly needs support and active feedback. My ambition is to mimic the old DVD visuals of *The Matrix* franchise alongside my uncooked idea of **Decipher**, the answer to my problem statement **D I S C R E E T**.
 
 It is just a portfolio to be updated as my skills increase. Right now it is a mess, and campaign photos, reel thumbnails, achievement badges, and full case-study writeups are still being worked through.
 
 <p align="left">
   <a href="https://abdul-hadi-lakhpatwala.vercel.app"><img src="https://img.shields.io/badge/Live%20Build-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Portfolio" /></a>
+  <a href="https://abdul-hadi-lakhpatwala.vercel.app/connect"><img src="https://img.shields.io/badge/Connect-Page-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Connect Page" /></a>
   <a href="https://diocese-trees.github.io/portfolio-abdulhadi-workinprogress/"><img src="https://img.shields.io/badge/Mirror-GitHub%20Pages-1f2937?style=flat-square&logo=githubpages&logoColor=white" alt="GH Pages Portfolio" /></a>
   <a href="https://github.com/Diocese-trees/portfolio-abdulhadi-workinprogress"><img src="https://img.shields.io/badge/Status-Active%20WIP-d97706?style=flat-square&logo=github&logoColor=white" alt="WIP Repo" /></a>
 </p>
@@ -170,6 +179,8 @@ I built the base for our team to create our website as a selling point and proof
 | :---: | :--- | :--- | :--- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/advegen-mark-dark.jpg"><img src="assets/advegen-mark-light.jpg" alt="Advegen" width="44"></picture> | **Advegen** | **Website.** Branding built on strategy. Built the base for our team to create our website as a selling point and proof of work. We do what we say. | [Live](https://advegen.github.io/advegen-main/) · [`advegen/advegen-main`](https://github.com/advegen/advegen-main) · [Docs](https://github.com/advegen/advegen-documentation) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN" width="52"></picture> | **The Creative Nexus (TCN)** | **Website.** A support system that redefines community by tying industry gaps, supporting in multiple ways, and being there for you when others are "fake busy." | [Live](https://diocese-trees.github.io/the-creative-nexus/) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Organic Campaigns" width="44"></picture> | **TCN Organic Campaigns** | **Project.** Admin panel and front end to create "I'm attending" posters, after-event visual collateral, and registration sign-ups. | [`Diocese-trees/organic-campaigns-tcn`](https://github.com/Diocese-trees/organic-campaigns-tcn) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tcn-logo-dark.png"><img src="assets/tcn-logo-light.png" alt="TCN Reflections" width="44"></picture> | **TCN Reflections** | **Project.** Interactive web app for campaign participation like New Year carousel designs that boost personal profiles and branding. | [`Diocese-trees/the-creative-nexus-reflections`](https://github.com/Diocese-trees/the-creative-nexus-reflections) |
 | <img src="assets/elite-mark.jpg" alt="ELITE" width="44"> | **ELITE** | **Project.** Lead with an example and become the change you want to reform in your surroundings. A well-structured cohort to build a career in social entrepreneurship and advocate for causes larger than your life. | [Live](https://diocese-trees.github.io/the-creative-nexus/elite.html) · [`Diocese-trees/the-creative-nexus`](https://github.com/Diocese-trees/the-creative-nexus) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%2343225E" width="28" alt="Brandvegen"> | **Brandvegen** | **Project.** The key to becoming a brand marketer or adding a branding touch to your digital marketing portfolio. | [`Diocese-trees/Brandvegen`](https://github.com/Diocese-trees/Brandvegen) · [`advegen/brandvegen`](https://github.com/advegen/brandvegen) |
 | <img src="https://api.iconify.design/lucide/help-circle.svg?color=%230F766E" width="28" alt="Alfaaz"> | **Alfaaz** | **Project.** Helping Alfaaz being built alongside the core initiatives. | Active build |
