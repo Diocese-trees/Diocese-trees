@@ -35,16 +35,10 @@ I'm **Abdul Hadi**, a content strategist & social media marketer (3+ years, 50k+
 ```mermaid
 flowchart TD
     Core["MY CORE"]
-    Core --> M["Marketing<br/>Strategy · Copywriting · Storytelling<br/>Content Creation · Growth"]
-    Core --> P["People Management<br/>Building · Aligning<br/>Leading · Training Teams"]
-    Core --> C["Corporate Leadership<br/>Decisions · Operations · Ownership<br/>Alliances · Planning"]
-    Core --> E["Event Marketing<br/>Curation · Planning · Management<br/>Outreach · Vendors"]
-
-    style Core fill:#000000,stroke:#FACC15,stroke-width:2px,color:#FFFFFF
-    style M fill:#0F766E,stroke:#0D9488,stroke-width:1px,color:#FFFFFF
-    style P fill:#065F46,stroke:#10B981,stroke-width:1px,color:#FFFFFF
-    style C fill:#DC2626,stroke:#EF4444,stroke-width:1px,color:#FFFFFF
-    style E fill:#111827,stroke:#FACC15,stroke-width:1px,color:#FACC15
+    Core --> M["Marketing: Strategy, Copywriting, Storytelling, Content, Growth"]
+    Core --> P["People Management: Building, Aligning, Leading, Training"]
+    Core --> C["Corporate Leadership: Decisions, Operations, Ownership, Planning"]
+    Core --> E["Event Marketing: Curation, Planning, Management, Outreach, Vendors"]
 ```
 
 ---
